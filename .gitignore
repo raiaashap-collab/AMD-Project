@@ -1,0 +1,45 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+/.log/
+/.kotlin/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Firebase configuration (contains API keys)
+app/google-services.json
+google-services.json
+
+# Environment files
+.env
+.env.local
+.env.*.local
+*.env
+
+# API Keys and secrets
+secrets.properties
+api_keys.properties
+api-key.txt
+**/api-key.txt
+
+# Keystore files
+*.jks
+*.keystore
+release.properties
+
+# Signing configurations
+signing.properties
+
+# Generated files
+app/src/main/res/values/google_maps_api.xml

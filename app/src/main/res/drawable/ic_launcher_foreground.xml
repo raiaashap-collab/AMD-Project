@@ -1,0 +1,79 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Main fitness icon - Stylized dumbbell with gradient -->
+    <group>
+        <!-- Left weight with gradient -->
+        <path android:pathData="M28,42L28,66L40,66L40,42Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="28"
+                    android:startY="42"
+                    android:endX="40"
+                    android:endY="66"
+                    android:type="linear">
+                    <item android:color="#FFFFFF" android:offset="0.0" />
+                    <item android:color="#E3F2FD" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        
+        <!-- Left weight highlight -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.6"
+            android:pathData="M30,44L30,50L38,50L38,44Z" />
+        
+        <!-- Center bar -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M42,50L66,50L66,58L42,58Z" />
+        
+        <!-- Right weight with gradient -->
+        <path android:pathData="M68,42L68,66L80,66L80,42Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="68"
+                    android:startY="42"
+                    android:endX="80"
+                    android:endY="66"
+                    android:type="linear">
+                    <item android:color="#FFFFFF" android:offset="0.0" />
+                    <item android:color="#E3F2FD" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        
+        <!-- Right weight highlight -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.6"
+            android:pathData="M70,44L70,50L78,50L78,44Z" />
+        
+        <!-- Purple accent circle -->
+        <path
+            android:fillColor="#7B1FA2"
+            android:pathData="M50,52C50,52.5 50.5,53 51,53C51.5,53 52,52.5 52,52C52,51.5 51.5,51 51,51C50.5,51 50,51.5 50,52Z" />
+        
+        <!-- Decorative elements -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.3"
+            android:pathData="M35,35C35,36.1 35.9,37 37,37C38.1,37 39,36.1 39,35C39,33.9 38.1,33 37,33C35.9,33 35,33.9 35,35Z" />
+        
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.3"
+            android:pathData="M69,35C69,36.1 69.9,37 71,37C72.1,37 73,36.1 73,35C73,33.9 72.1,33 71,33C69.9,33 69,33.9 69,35Z" />
+    </group>
+    
+    <!-- Outer glow effect -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.1"
+        android:pathData="M54,25C38.5,25 26,37.5 26,53C26,68.5 38.5,81 54,81C69.5,81 82,68.5 82,53C82,37.5 69.5,25 54,25Z" />
+</vector>

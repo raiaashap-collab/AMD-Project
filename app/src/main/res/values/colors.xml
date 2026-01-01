@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Light Backgrounds -->
+    <color name="cloud_dancer">#F2F2F2</color>
+    <color name="cloud_dancer_light">#FAFAFA</color>
+
+    <!-- Dark Theme Backgrounds -->
+    <color name="warm_ink">#0F0F0F</color>
+    <color name="warm_ink_light">#1A1A1A</color>
+    <color name="warm_ink_surface">#181818</color>
+    <color name="warm_ink_surface_variant">#242424</color>
+
+    <!-- Primary - Power Red -->
+    <color name="primary">#D32F2F</color>
+    <color name="primary_variant">#B71C1C</color>
+    <color name="primary_light">#EF5350</color>
+    <color name="primary_dark_theme">#E57373</color>
+
+    <!-- Secondary - Steel Blue -->
+    <color name="secondary">#1976D2</color>
+    <color name="secondary_variant">#0D47A1</color>
+    <color name="secondary_light">#64B5F6</color>
+    <color name="secondary_dark_theme">#90CAF9</color>
+
+    <!-- Accent - Neon Orange -->
+    <color name="accent">#FF6F00</color>
+    <color name="accent_dark">#E65100</color>
+    <color name="accent_dark_theme">#FF9800</color>
+
+    <!-- Surface and Background -->
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#EEEEEE</color>
+    <color name="background">#F2F2F2</color>
+    <color name="background_dark">#0F0F0F</color>
+
+    <!-- Text - Light Theme -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#616161</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_secondary">#FFFFFF</color>
+
+    <!-- Text - Dark Theme -->
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#BDBDBD</color>
+    <color name="text_hint_dark">#757575</color>
+
+    <!-- Status Colors -->
+    <color name="success">#43A047</color>
+    <color name="warning">#FFA000</color>
+    <color name="error">#D32F2F</color>
+    <color name="error_dark_theme">#EF5350</color>
+    <color name="info">#1E88E5</color>
+
+    <!-- Card Colors -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_background_dark">#1A1A1A</color>
+    <color name="card_stroke">#E0E0E0</color>
+    <color name="card_stroke_dark">#333333</color>
+
+    <!-- Bottom Navigation -->
+    <color name="nav_selected">#D32F2F</color>
+    <color name="nav_unselected">#9E9E9E</color>
+    <color name="nav_selected_dark">#EF5350</color>
+    <color name="nav_unselected_dark">#757575</color>
+
+    <!-- Workout Progress -->
+    <color name="completed">#43A047</color>
+    <color name="pending">#FF6F00</color>
+    <color name="not_started">#9E9E9E</color>
+
+    <!-- Day Colors -->
+    <color name="day_sunday">#D32F2F</color>
+    <color name="day_monday">#1976D2</color>
+    <color name="day_tuesday">#388E3C</color>
+    <color name="day_wednesday">#F57C00</color>
+    <color name="day_thursday">#7B1FA2</color>
+    <color name="day_friday">#00796B</color>
+    <color name="day_saturday">#5D4037</color>
+
+    <!-- Equipment Categories -->
+    <color name="category_clothing">#EC407A</color>
+    <color name="category_accessories">#FFB300</color>
+    <color name="category_nutrition">#66BB6A</color>
+    <color name="category_electronics">#42A5F5</color>
+
+</resources>

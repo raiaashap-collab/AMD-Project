@@ -1,0 +1,385 @@
+<resources>
+    <string name="app_name">FitLife</string>
+    <string name="app_tagline">Your Personal Fitness Companion</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- Google Maps API Key - Replace with your actual key -->
+    <string name="google_maps_key">YOUR_GOOGLE_MAPS_API_KEY_HERE</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_routines">Workouts</string>
+    <string name="nav_checklist">Tracker</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_map">Map</string>
+
+    <!-- Authentication -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="name">Name</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_in">Sign In</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="create_account">Create Account</string>
+    <string name="join_fitlife">Join FitLife Today</string>
+
+    <!-- Home Screen -->
+    <string name="greeting_morning">Hello, Good Morning</string>
+    <string name="greeting_afternoon">Hello, Good Afternoon</string>
+    <string name="greeting_evening">Hello, Good Evening</string>
+    <string name="todays_workout">Today\'s Workout</string>
+    <string name="weekly_progress">Weekly Progress</string>
+    <string name="upcoming_routines">Upcoming Routines</string>
+    <string name="no_workout_today">No workout scheduled for today</string>
+    <string name="start_workout">Start Workout</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="view_all">View All</string>
+    <string name="completed">Completed</string>
+    <string name="pending">Pending</string>
+
+    <!-- Workout recommendations -->
+    <string name="recommended_plan">Recommended plan</string>
+    <string name="recommended_plan_subtitle">Tell us your goal, level, equipment and schedule, and we’ll build a 4-week plan with rest days and weekly progression.</string>
+    <string name="generate_plan">Generate plan</string>
+    <string name="filter_by_day">Filter by day</string>
+    <string name="build_your_plan">Build your plan</string>
+    <string name="build_your_plan_subtitle">Generate a 4-week plan based on your goal, level, equipment and time per session.</string>
+    <string name="goal">Goal</string>
+    <string name="goal_fat_loss">Fat loss</string>
+    <string name="goal_muscle_gain">Muscle gain</string>
+    <string name="level">Level</string>
+    <string name="level_beginner">Beginner</string>
+    <string name="level_intermediate">Intermediate</string>
+    <string name="level_advanced">Advanced</string>
+    <string name="days_per_week_default">Days per week: 3</string>
+    <string name="days_per_week_format">Days per week: %d</string>
+    <string name="time_per_session_default">Time per session: 45 min</string>
+    <string name="time_per_session_format">Time per session: %d min</string>
+    <string name="equipment_available">Available equipment</string>
+    <string name="equipment_none">No equipment</string>
+    <string name="equipment_dumbbells">Dumbbells</string>
+    <string name="equipment_bands">Resistance bands</string>
+    <string name="equipment_pullup_bar">Pull-up bar</string>
+    <string name="equipment_full_gym">Full gym</string>
+    <string name="injuries">Injury considerations</string>
+    <string name="injury_none">None</string>
+    <string name="injury_knee">Knee</string>
+    <string name="injury_shoulder">Shoulder</string>
+    <string name="injury_lower_back">Lower back</string>
+    <string name="injury_wrist">Wrist</string>
+    <string name="week_1">W1</string>
+    <string name="week_2">W2</string>
+    <string name="week_3">W3</string>
+    <string name="week_4">W4</string>
+    <string name="copy_json">Copy JSON</string>
+    <string name="save_to_workouts">Save to Workouts</string>
+    <string name="plan_summary_format">%1$s • %2$s • %3$d days/wk • %4$d min</string>
+    <string name="generate_first">Generate a plan first</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="login_required">Please log in to save workouts</string>
+    <string name="plan_saved">Plan saved to Workouts</string>
+    <string name="plan_save_failed">Couldn’t save plan: %s</string>
+    <string name="day_type_workout">Workout</string>
+    <string name="day_type_rest">Rest</string>
+    <string name="rest_day_default">Rest day</string>
+    <string name="minutes_format">%d min</string>
+    <string name="plan_exercise_line">%1$dx%2$s • %3$s (rest %4$ds)</string>
+
+    <!-- Routines -->
+    <string name="my_routines">My Workouts</string>
+    <string name="add_routine">Add Workouts</string>
+    <string name="edit_routine">Edit Workouts</string>
+    <string name="delete_routine">Delete Workouts</string>
+    <string name="routine_name">Workouts Name</string>
+    <string name="routine_description">Description</string>
+    <string name="select_day">Select Day</string>
+    <string name="save_routine">Save Workout</string>
+    <string name="cancel">Undo</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="send">Send</string>
+    <string name="no_routines">No Workouts yet. Tap +, Create Workouts!</string>
+    <string name="routine_saved">Workouts saved successfully</string>
+    <string name="routine_deleted">Workouts deleted</string>
+    <string name="confirm_delete_routine">Are you sure you want to delete this Workout?</string>
+
+    <!-- Exercises -->
+    <string name="exercises">Workouts</string>
+    <string name="add_exercise">Add Workouts</string>
+    <string name="edit_exercise">Edit Workouts</string>
+    <string name="exercise_name">Workout Name</string>
+    <string name="sets">Sets</string>
+    <string name="reps">Reps</string>
+    <string name="instructions">Instructions</string>
+    <string name="no_exercises">No workouts added yet</string>
+    <string name="mark_as_done">Mark as Done</string>
+    <string name="mark_as_incomplete">Mark as Incomplete</string>
+    <string name="exercise_completed">Workout completed!</string>
+
+    <!-- Equipment -->
+    <string name="equipment">Equipment</string>
+    <string name="add_equipment">Add Equipment</string>
+    <string name="equipment_name">Equipment Name</string>
+    <string name="select_category">Select Category</string>
+    <string name="no_equipment">No equipment required</string>
+
+    <!-- Checklist -->
+    <string name="equipment_checklist">Equipment Checklist</string>
+    <string name="weekly_equipment">Weekly Equipment</string>
+    <string name="all_equipment_ready">All equipment ready!</string>
+    <string name="items_pending">%d items pending</string>
+    <string name="send_via_sms">Send via SMS</string>
+    <string name="share_checklist">Share Checklist</string>
+    <string name="checklist_empty">No equipment needed this week</string>
+    <string name="select_contact">Select Contact</string>
+    <string name="equipment_list_subject">FitLife Equipment List</string>
+    <string name="equipment_list_message">Hey! Here\'s my workout equipment list:\n\n%s</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="account_settings">Account Settings</string>
+    <string name="member_since">Member since %s</string>
+    <string name="total_workouts">Total Workouts</string>
+    <string name="completed_this_week">Completed This Week</string>
+    <string name="saved_locations">Saved Locations</string>
+    <string name="app_settings">App Settings</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="notifications">Notifications</string>
+    <string name="about">About</string>
+    <string name="version">Version %s</string>
+    <string name="confirm_logout">Are you sure you want to logout?</string>
+
+    <!-- Geotagging/Maps -->
+    <string name="locations">Locations</string>
+    <string name="add_location">Add Location</string>
+    <string name="edit_location">Edit Location</string>
+    <string name="location_name">Location Name</string>
+    <string name="location_type">Location Type</string>
+    <string name="location_address">Address</string>
+    <string name="select_on_map">Select on Map</string>
+    <string name="current_location">Use Current Location</string>
+    <string name="search_location">Search Location</string>
+    <string name="link_to_routine">Link to Routine</string>
+    <string name="no_locations">No saved locations yet</string>
+    <string name="location_saved">Location saved</string>
+    <string name="location_deleted">Location deleted</string>
+    <string name="view_on_map">View on Map</string>
+    <string name="gym">Gym</string>
+    <string name="yoga_studio">Zumba Studio</string>
+    <string name="park">Park</string>
+    <string name="home">Home</string>
+    <string name="swimming_pool">Sauna bath</string>
+    <string name="other">Other</string>
+    <string name="location_permission_required">Location permission is required to use this feature</string>
+    <string name="location_permission_denied">Location permission denied</string>
+    <string name="enable_location">Enable Location Services</string>
+
+    <!-- Days of Week -->
+    <string name="sunday">Sunday</string>
+    <string name="monday">Monday</string>
+    <string name="tuesday">Tuesday</string>
+    <string name="wednesday">Wednesday</string>
+    <string name="thursday">Thursday</string>
+    <string name="friday">Friday</string>
+    <string name="saturday">Saturday</string>
+    <string name="unscheduled">Unscheduled</string>
+
+    <!-- Equipment Categories -->
+    <string name="category_strength">Strength Equipment</string>
+    <string name="category_cardio">Cardio Equipment</string>
+    <string name="category_mats">Mats &amp; Flooring</string>
+    <string name="category_accessories">Accessories</string>
+    <string name="category_weights">Weights</string>
+    <string name="category_resistance">Resistance Bands</string>
+    <string name="category_other">Other</string>
+
+    <!-- Validation Messages -->
+    <string name="error_empty_field">This field cannot be empty</string>
+    <string name="error_invalid_email">Please enter a valid email</string>
+    <string name="error_short_password">Password must be at least 8 characters</string>
+    <string name="error_passwords_dont_match">Passwords don\'t match</string>
+    <string name="error_login_failed">Login failed. Please check your credentials.</string>
+    <string name="error_registration_failed">Registration failed. Please try again.</string>
+    <string name="error_email_exists">Email already registered</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+
+    <!-- Confirmations -->
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+    <string name="confirm">Confirm</string>
+    <string name="are_you_sure">Are you sure?</string>
+
+    <!-- Misc -->
+    <string name="loading">Loading…</string>
+    <string name="retry">Retry</string>
+    <string name="close">Close</string>
+    <string name="done">Done</string>
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+    <string name="skip">Skip</string>
+
+    <!-- Profile Extras -->
+    <string name="total_routines">Routines</string>
+    <string name="day_streak">Day Streak</string>
+    <string name="settings">Settings</string>
+    <string name="version_info">FitLife version1.0.0</string>
+
+    <!-- Accessibility -->
+    <string name="location_icon">Location</string>
+    <string name="delete_icon">Delete</string>
+    <string name="navigate_icon">Navigate</string>
+    <string name="edit_icon">Edit</string>
+    <string name="more_options">More options</string>
+    <string name="completion_status">Completion status</string>
+    <string name="workout_icon">Workout</string>
+    <string name="stat_icon">Statistic</string>
+    <string name="menu_icon">Menu</string>
+
+    <!-- Placeholders -->
+    <string name="placeholder_user">User</string>
+    <string name="placeholder_initials">JD</string>
+    <string name="placeholder_name">John Doe</string>
+    <string name="placeholder_email">john@example.com</string>
+    <string name="placeholder_member_since">Member since December 2025</string>
+    <string name="placeholder_zero">0</string>
+    <string name="placeholder_progress">0/0</string>
+    <string name="placeholder_items_checked">0 items checked</string>
+    <string name="placeholder_locations">0 locations</string>
+    <string name="placeholder_exercises">0 exercises</string>
+    <string name="placeholder_sets_reps">3 sets × 15 reps</string>
+    <string name="placeholder_routine_name">Routine Name</string>
+    <string name="placeholder_exercise_name">Exercise Name</string>
+    <string name="placeholder_location_name">Location Name</string>
+    <string name="placeholder_category">Category</string>
+    <string name="placeholder_equipment_name">Equipment Name</string>
+    <string name="placeholder_qty">Qty: 1</string>
+    <string name="placeholder_address">123 Main St</string>
+    <string name="placeholder_instructions">Instructions go here…</string>
+    <string name="placeholder_location_label">📍 Location</string>
+
+    <!-- Days Short -->
+    <string name="day_all">All</string>
+    <string name="day_sun">Sun</string>
+    <string name="day_mon">Mon</string>
+    <string name="day_tue">Tue</string>
+    <string name="day_wed">Wed</string>
+    <string name="day_thu">Thu</string>
+    <string name="day_fri">Fri</string>
+    <string name="day_sat">Sat</string>
+
+    <!-- Dialog Labels -->
+    <string name="phone_number">Phone Number</string>
+    <string name="message">Message</string>
+    <string name="message_hint">You can edit the message before sending</string>
+    <string name="location_hint">📍 Location will be saved at the current map position</string>
+    <string name="navigate">Navigate</string>
+    <string name="mark_complete">Mark Complete</string>
+    <string name="delete_exercise">Delete exercise</string>
+    <string name="workouts_completed">workouts\ncompleted</string>
+
+    <!-- Emoji strings for accessibility (Gym-focused) -->
+    <string name="emoji_checkmark">✅</string>
+    <string name="emoji_workout">🏋️</string>
+    <string name="emoji_muscle">💪</string>
+    <string name="emoji_location">📍</string>
+    <string name="emoji_clipboard">📋</string>
+    <string name="emoji_sleeping">😴</string>
+    <string name="emoji_running">🏃‍♂️</string>
+    <string name="emoji_cycling">🚴‍♂️</string>
+    <string name="emoji_yoga">🧘‍♂️</string>
+    <string name="emoji_swimming">🏊‍♂️</string>
+    <string name="emoji_lightning">⚡</string>
+    <string name="emoji_target">🎯</string>
+    <string name="emoji_fire">🔥</string>
+
+
+    <!-- Default values -->
+    <string name="default_sets">3</string>
+    <string name="default_reps">15</string>
+
+    <!-- Format strings -->
+    <string name="sets_reps_format">%1$d sets × %2$d reps</string>
+    <string name="exercises_count_format">%d exercises</string>
+    <string name="checked_count_format">%1$d/%2$d</string>
+    <string name="day_indicator_none">—</string>
+    <string name="locations_count_format">%d locations</string>
+    <string name="progress_count_format">%1$d/%2$d</string>
+
+    <!-- SMS messages -->
+    <string name="opening_sms_app">Opening SMS app…</string>
+    <string name="sms_sent_success">SMS sent successfully!</string>
+    <string name="sms_send_failed">Failed to send SMS: %s</string>
+
+    <!-- Toast messages -->
+    <string name="welcome_user">Welcome to FitLife, %s!</string>
+    <string name="welcome_back_user">Welcome back, %s!</string>
+    <string name="contacts_permission_granted">Contacts access granted</string>
+    <string name="no_equipment_to_send">No equipment to send</string>
+    <string name="no_equipment_to_share">No equipment to share</string>
+    <string name="navigate_to_routines">Navigate to Workouts</string>
+    <string name="equipment_removed">Equipment removed</string>
+    <string name="sms_permission_required">SMS permission required</string>
+    <string name="contacts_permission_required">Contacts permission required</string>
+    <string name="please_enter_phone">Please enter a phone number</string>
+    <string name="photo_captured">Photo captured!</string>
+    <string name="photo_selected">Photo selected!</string>
+    <string name="notifications_disabled">Notifications disabled</string>
+    <string name="notifications_enabled">Notifications enabled</string>
+    <string name="enable_notifications_settings">Please enable notifications in settings</string>
+    <string name="camera_launch_failed">Failed to launch camera: %s</string>
+    <string name="camera_permission_required">Camera permission required</string>
+    <string name="storage_permission_required">Storage permission required</string>
+    <string name="name_email_required">Name and email cannot be empty</string>
+    <string name="profile_updated">Profile updated</string>
+    <string name="please_enter_location_name">Please enter a location name</string>
+
+    <!-- About dialog -->
+    <string name="about_title">About FitLife</string>
+    <string name="about_message">FitLife v1.0.0\n\nYour personal fitness companion for:\n• Workout routine management\n• Equipment tracking\n• Gym location mapping\n\n Idleshade@Quanta \n\n All rights belong to FitLife Team</string>
+
+    <!-- Plurals -->
+    <plurals name="items_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+
+    <plurals name="exercises_count">
+        <item quantity="one">%d exercise</item>
+        <item quantity="other">%d exercises</item>
+    </plurals>
+
+    <!-- Exercise Image strings -->
+    <string name="exercise_image">Exercise Image</string>
+    <string name="tap_to_add_image">Tap to add image</string>
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="or_choose_preset">Or choose a preset</string>
+    <string name="preset_image">Preset image</string>
+    <string name="or_select_emoji">Or select an emoji</string>
+
+    <!-- Contact picker strings -->
+    <string name="pick_from_contacts">Pick from Contacts</string>
+    <string name="contact_selected">Contact selected: %s</string>
+    <string name="no_phone_for_contact">No phone number found for this contact</string>
+
+    <!-- Profile photo strings -->
+    <string name="profile_photo_updated">Profile photo updated!</string>
+    <string name="profile_photo">Profile photo</string>
+    <string name="error_saving_photo">Error saving photo. Please try again.</string>
+    <string name="error_user_not_found">User not found. Please log in again.</string>
+    <string name="error_not_logged_in">Not logged in. Please log in first.</string>
+
+    <!-- Accessibility strings -->
+    <string name="toggle_notifications">Toggle notifications on or off</string>
+    <string name="toggle_dark_mode">Toggle dark mode on or off</string>
+    <string name="Dev">Idleshade@Quanta</string>
+</resources>

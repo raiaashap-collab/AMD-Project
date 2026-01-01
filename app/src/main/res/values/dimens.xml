@@ -1,0 +1,27 @@
+<resources>
+    <!-- Spacing scale (8dp grid with small steps) -->
+    <dimen name="space_4">4dp</dimen>
+    <dimen name="space_8">8dp</dimen>
+    <dimen name="space_12">12dp</dimen>
+    <dimen name="space_16">16dp</dimen>
+    <dimen name="space_20">20dp</dimen>
+    <dimen name="space_24">24dp</dimen>
+    <dimen name="space_32">32dp</dimen>
+    <dimen name="space_40">40dp</dimen>
+    <dimen name="space_48">48dp</dimen>
+    <dimen name="space_64">64dp</dimen>
+
+    <!-- Component sizing -->
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="touch_target_min">48dp</dimen>
+
+    <!-- Radius tokens -->
+    <dimen name="radius_sm">12dp</dimen>
+    <dimen name="radius_md">16dp</dimen>
+    <dimen name="radius_lg">24dp</dimen>
+
+    <!-- Elevation tokens -->
+    <dimen name="elevation_sm">2dp</dimen>
+    <dimen name="elevation_md">6dp</dimen>
+    <dimen name="elevation_lg">10dp</dimen>
+</resources>
